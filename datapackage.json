@@ -1,0 +1,352 @@
+{
+  "name": "datapackage-factory-openmv",
+  "title": "OpenMV Datapackage Factory Datasets",
+  "description": "Collection of OpenMV example datasets, referenced from a single root datapackage.",
+  "profile": "data-package",
+  "licenses": [
+    {
+      "name": "ODC-PDDL-1.0",
+      "path": "http://opendatacommons.org/licenses/pddl/",
+      "title": "Open Data Commons Public Domain Dedication and License v1.0"
+    }
+  ],
+  "resources": [
+    {
+      "name": "aeration-rate",
+      "path": "aeration-rate/data/aeration-rate.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "ammonia-concentration",
+      "path": "ammonia-concentration/data/ammonia-concentration.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "batch-yield-purity",
+      "path": "batch-yield-purity/data/batch-yield-purity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "batch-yields",
+      "path": "batch-yields/data/batch-yields.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "bioreactor-yields",
+      "path": "bioreactor-yields/data/bioreactor-yields.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "blender-efficiency",
+      "path": "blender-efficiency/data/blender-efficiency.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "brittleness-index",
+      "path": "brittleness-index/data/brittleness-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "certificates-of-analysis",
+      "path": "certificates-of-analysis/data/certificates-of-analysis.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "cheddar-cheese",
+      "path": "cheddar-cheese/data/cheddar-cheese.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "class-grades",
+      "path": "class-grades/data/class-grades.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "distillate-flowrate",
+      "path": "distillate-flowrate/data/distillate-flowrate.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "distillation-tower",
+      "path": "distillation-tower/data/distillation-tower.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "electricity-usage",
+      "path": "electricity-usage/data/electricity-usage.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "film-thickness",
+      "path": "film-thickness/data/film-thickness.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "flotation-cell",
+      "path": "flotation-cell/data/flotation-cell.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "food-consumption",
+      "path": "food-consumption/data/food-consumption.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "food-texture",
+      "path": "food-texture/data/food-texture.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "gas-furnace",
+      "path": "gas-furnace/data/gas-furnace.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "kamyr-digester",
+      "path": "kamyr-digester/data/kamyr-digester.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "kappa-number",
+      "path": "kappa-number/data/kappa-number.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "LDPE",
+      "path": "LDPE/data/LDPE.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "oil-company-doe",
+      "path": "oil-company-doe/data/oil-company-doe.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "paper-basis-weight",
+      "path": "paper-basis-weight/data/paper-basis-weight.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "peas",
+      "path": "peas/data/peas.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "raw-material-height",
+      "path": "raw-material-height/data/raw-material-height.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "raw-material-outcome",
+      "path": "raw-material-outcome/data/raw-material-outcome.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "raw-material-properties",
+      "path": "raw-material-properties/data/raw-material-properties.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "room-temperatures",
+      "path": "room-temperatures/data/room-temperatures.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "rubber-colour",
+      "path": "rubber-colour/data/rubber-colour.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "sawdust",
+      "path": "sawdust/data/sawdust.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "silicon-wafer-thickness",
+      "path": "silicon-wafer-thickness/data/Silicon wafer thickness.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "six-point-board-thickness",
+      "path": "six-point-board-thickness/data/six-point-board-thickness.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "solvents",
+      "path": "solvents/data/solvents.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "systematic-method",
+      "path": "systematic-method/data/systematic-method.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "tablet-spectral",
+      "path": "tablet-spectral/data/tablet-spectral.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "travel-times",
+      "path": "travel-times/data/travel-times.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "unlimited-time-test-2",
+      "path": "unlimited-time-test-2/data/unlimited-time-test-2.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "unlimited-time-test-3",
+      "path": "unlimited-time-test-3/data/unlimited-time-test-3.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "unlimited-time-test",
+      "path": "unlimited-time-test/data/unlimited-time-test.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "website-traffic",
+      "path": "website-traffic/data/website-traffic.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "wine-doe",
+      "path": "wine-doe/data/wine-doe.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "wood-fibres",
+      "path": "wood-fibres/data/wood-fibres.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8"
+    }
+  ],
+  "version": "0.1.0"
+}
