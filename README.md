@@ -4,13 +4,13 @@
 
 ## Data
 
-Each dataset is one CSV file, unchanged from [OpenMV.net](https://openmv.net/), which has a page about each with its source.
+Each dataset is one CSV file, as collected from [OpenMV.net](https://openmv.net/), which has a page about each with its source.
 
 | Dataset | What it holds |
 |---|---|
 | [Aeration rate](aeration-rate/data/aeration-rate.csv) | The total airflow added to an aeration tank, in litres, during a 1 minute period |
 | [Ammonia concentration](ammonia-concentration/data/ammonia-concentration.csv) | The ammonia concentration in a liquid stream, measured every 6 hours, from a waste water treatment unit |
-| [Batch yield and purity](batch-yield-purity/data/batch-yield-purity.csv) | The two columns in the data set are: the percentage yield from a batch reactor, and |
+| [Batch yield and purity](batch-yield-purity/data/batch-yield-purity.csv) | The percentage yield from a batch reactor, and the purity of the feedstock |
 | [Batch yields](batch-yields/data/batch-yields.csv) | The historical percentage yields from a batch reactor for 300 sequential batches |
 | [Bioreactor yields](bioreactor-yields/data/bioreactor-yields.csv) | The percentage yield from a bioreactor given the temperature, impeller speed, duration, and whether or not the reactor has baffles |
 | [Blender efficiency](blender-efficiency/data/blender-efficiency.csv) | The effect of 4 factors on blending efficiency |
