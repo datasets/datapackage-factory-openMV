@@ -4,7 +4,7 @@
 
 ## Data
 
-Each dataset is one CSV file, as collected from [OpenMV.net](https://openmv.net/), which has a page about each with its source.
+Each dataset is one CSV file, as collected from [OpenMV.net](https://openmv.net/), which has a page about each with its source. One change: in Class grades, three rows where the final grade is missing had an extra comma at the end, which is removed so every row has six cells.
 
 | Dataset | What it holds |
 |---|---|
