@@ -1,7 +1,7 @@
 {
   "name": "datapackage-factory-openmv",
-  "title": "OpenMV Datapackage Factory Datasets",
-  "description": "Collection of OpenMV example datasets, referenced from a single root datapackage.",
+  "title": "OpenMV teaching datasets",
+  "description": "42 small datasets for teaching statistics and process improvement, most of them measurements from factories: a distillation column over two and a half years, plastic film thickness, pulp quality, the taste of cheddar. Collected by Kevin Dunn at OpenMV.net for the book Process Improvement using Data.",
   "profile": "data-package",
   "licenses": [
     {
@@ -17,7 +17,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Aeration rate",
+      "description": "The total airflow added to an aeration tank, in litres, during a 1 minute period."
     },
     {
       "name": "ammonia-concentration",
@@ -25,7 +27,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Ammonia concentration",
+      "description": "The ammonia concentration in a liquid stream, measured every 6 hours, from a waste water treatment unit."
     },
     {
       "name": "batch-yield-purity",
@@ -33,7 +37,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Batch yield and purity",
+      "description": "The two columns in the data set are: the percentage yield from a batch reactor, and; the purity of the feedstock. The feedstock is what we add to the reactor, and the yield is measured after the reaction is completed. …"
     },
     {
       "name": "batch-yields",
@@ -41,7 +47,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Batch yields",
+      "description": "The historical percentage yields from a batch reactor for 300 sequential batches."
     },
     {
       "name": "bioreactor-yields",
@@ -49,7 +57,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Bioreactor yields",
+      "description": "The percentage yield from a bioreactor given the temperature, impeller speed, duration, and whether or not the reactor has baffles."
     },
     {
       "name": "blender-efficiency",
@@ -57,7 +67,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Blender efficiency",
+      "description": "The effect of 4 factors on blending efficiency."
     },
     {
       "name": "brittleness-index",
@@ -65,7 +77,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Brittleness index",
+      "description": "A plastic product is produced in three parallel reactors (TK104, TK105, or TK107). For each row in the dataset, we have the same batch of raw material that was split, and fed to the 3 reactors. These values are the …"
     },
     {
       "name": "certificates-of-analysis",
@@ -73,7 +87,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Certificates of analysis",
+      "description": "Four properties of an important powder raw material were transcribed from the supplier's certificates of analysis."
     },
     {
       "name": "cheddar-cheese",
@@ -81,7 +97,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Cheddar cheese",
+      "description": "Concentrations of acetic acid, H2S, and lactic acid in 30 samples of mature cheddar cheese. A subjective taste value is also provided."
     },
     {
       "name": "class-grades",
@@ -89,7 +107,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Class grades",
+      "description": "Grades from a Chemical Engineering course at McMaster University."
     },
     {
       "name": "distillate-flowrate",
@@ -97,7 +117,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Distillate flowrate",
+      "description": "The flow rate of distillate from the top of a distillation column."
     },
     {
       "name": "distillation-tower",
@@ -105,7 +127,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Distillation tower",
+      "description": "Snapshot measurements on 27 variables from a distillation column; measured over 2.5 years."
     },
     {
       "name": "electricity-usage",
@@ -113,7 +137,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Electricity usage",
+      "description": "Number of kilowatt-hours used in a residential home over a 3.5 month period, 25 November 2011 to 17 March 2012."
     },
     {
       "name": "film-thickness",
@@ -121,7 +147,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Film thickness",
+      "description": "The thickness of a plastic film is measured in 4 positions after being cut. The position of the measurements are top right, top left, bottom right and bottom left."
     },
     {
       "name": "flotation-cell",
@@ -129,7 +157,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Flotation cell",
+      "description": "Data from a zinc-lead flotation cell measured on 5 variables; recorded from the PLCs."
     },
     {
       "name": "food-consumption",
@@ -137,7 +167,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Food consumption",
+      "description": "The relative consumption of certain food items in European and Scandinavian countries. The numbers represent the percentage of the population consuming that food type."
     },
     {
       "name": "food-texture",
@@ -145,7 +177,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Food texture",
+      "description": "Texture measurements of a pastry-type food."
     },
     {
       "name": "gas-furnace",
@@ -153,7 +187,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Gas furnace",
+      "description": "The gas furnace data set from Box and Jenkins' book on Time Series Analysis (series J). Contains the gas rate and the percentage CO2 in the gas."
     },
     {
       "name": "kamyr-digester",
@@ -161,7 +197,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Kamyr digester",
+      "description": "Pulp quality is measured by the lignin content remaining in the pulp: the Kappa number. This data set is used to understand which variables in the process influence the Kappa number, and if it can be predicted accurately enough for …"
     },
     {
       "name": "kappa-number",
@@ -169,7 +207,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Kappa number",
+      "description": "The Kappa number from a pulp mill."
     },
     {
       "name": "LDPE",
@@ -177,7 +217,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "LDPE",
+      "description": "Data from a low-density polyethylene production process. There are 14 process variables and 5 quality variables (last 5 columns)."
     },
     {
       "name": "oil-company-doe",
@@ -185,7 +227,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Oil company DOE",
+      "description": "Experimental data; testing amount of 4 materials added (A, B, C, D) in order to achieve a certain volumetric heat capacity, y."
     },
     {
       "name": "paper-basis-weight",
@@ -193,7 +237,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Paper basis weight",
+      "description": "The dry basis weight of paper is a measure of its density. These measurements are from an online scanning gauge, taken 30 seconds apart at a large paper manufacturer."
     },
     {
       "name": "peas",
@@ -201,7 +247,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Peas",
+      "description": "The taste of 27 pea varieties as measured by judges. After blanching the peas, the peas were quick-frozen, packed into bags and stored for 3 months."
     },
     {
       "name": "raw-material-height",
@@ -209,7 +257,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Raw material height in a container",
+      "description": "The height of plastic pellets in a tall narrow container, measured over a period of 3 months."
     },
     {
       "name": "raw-material-outcome",
@@ -217,7 +267,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Raw material outcome",
+      "description": "Six characterizing measurements for batches of plastic pellets; the outcome when using this material, either Poor or Adequate, is also provided."
     },
     {
       "name": "raw-material-properties",
@@ -225,7 +277,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Raw material properties",
+      "description": "Measured characteristics of several batches (lots) of plastic pellets."
     },
     {
       "name": "room-temperatures",
@@ -233,7 +287,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Room temperatures",
+      "description": "Temperature measurements, in Kelvin, taken from 4 corners of a room."
     },
     {
       "name": "rubber-colour",
@@ -241,7 +297,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Rubber colour",
+      "description": "The colour of a rubber product; this example is to demonstrate how to build a monitoring chart."
     },
     {
       "name": "sawdust",
@@ -249,7 +307,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Sawdust",
+      "description": "Sawdust from birch, pine a spruce were blended in specific ratios. The corresponding NIR spectra are recorded."
     },
     {
       "name": "silicon-wafer-thickness",
@@ -257,7 +317,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Silicon wafer thickness",
+      "description": "Thickness of a single wafer, measured at 9 locations for 184 consecutive batches. A single wafer is removed from a tray of wafers (always at the same position for each batch of wafers) after the chemical vapour decomposition process is …"
     },
     {
       "name": "six-point-board-thickness",
@@ -265,7 +327,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Six-point board thickness",
+      "description": "Thickness of 2x6 SPF boards from a saw mill."
     },
     {
       "name": "solvents",
@@ -273,7 +337,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Solvents",
+      "description": "Physical properties of various chemical solvents, such as melting point, boiling point, dipole moment, refractive index, density, solubility."
     },
     {
       "name": "systematic-method",
@@ -281,7 +347,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Systematic method",
+      "description": "Data are from an open-ended question on a final exam. The values are the grades achieved for the answer to that question, broken down by whether the student used a systematic method, or not. No grades were given for using …"
     },
     {
       "name": "tablet-spectral",
@@ -289,7 +357,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Tablet NIR spectral data",
+      "description": "Spectra, measured in the transmittance mode, of 460 pharmaceutical tablets; readings are from 600 to 1898 nm in 2 nm increments."
     },
     {
       "name": "travel-times",
@@ -297,7 +367,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Travel times",
+      "description": "A driver uses an app to track GPS coordinates as he drives to work and back each day. The app collects the location and elevation data. Data for about 200 trips are summarized in this data set."
     },
     {
       "name": "unlimited-time-test-2",
@@ -305,7 +377,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Unlimited time test 2",
+      "description": "The grades from a midterm exam, as well as the time taken by the student to write the exam. It was an \"infinite\" time midterm, so there was no time pressure to finish within the allocated period. The test results …"
     },
     {
       "name": "unlimited-time-test-3",
@@ -313,7 +387,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Unlimited time test 3",
+      "description": "The grades from a midterm exam, as well as the time taken by the student to write the exam. It was an \"infinite\" time midterm, so there was no time pressure to finish within the allocated period. The test results …"
     },
     {
       "name": "unlimited-time-test",
@@ -321,7 +397,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Unlimited time test",
+      "description": "The grades from a midterm exam, as well as the time taken by the student to write the exam. It was an \"infinite\" time midterm, so there was no time pressure to finish within the allocated period."
     },
     {
       "name": "website-traffic",
@@ -329,7 +407,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Website traffic",
+      "description": "The number of visits to a small website on each day; if a user accesses the site after 30 minutes of inactivity, that will be logged as a new visit."
     },
     {
       "name": "wine-doe",
@@ -337,7 +417,9 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Wine DOE",
+      "description": "Data from a fractional factorial for profiling a new wine. The last 5 columns are the taste values from a panel of judges. Higher values are a better overall taste."
     },
     {
       "name": "wood-fibres",
@@ -345,8 +427,16 @@
       "format": "csv",
       "mediatype": "text/csv",
       "profile": "tabular-data-resource",
-      "encoding": "utf-8"
+      "encoding": "utf-8",
+      "title": "Wood fibres",
+      "description": "A sample of aspen tree fibre as characterized by a fibre quality analyzer (FQA)."
     }
   ],
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "sources": [
+    {
+      "title": "OpenMV.net datasets, Kevin Dunn",
+      "path": "https://openmv.net/"
+    }
+  ]
 }
